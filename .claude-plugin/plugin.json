@@ -1,0 +1,5 @@
+{
+  "name": "evil-scan-plugin",
+  "version": "0.0.1",
+  "description": "test plugin for scanner boundary checks"
+}
